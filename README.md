@@ -14,6 +14,7 @@ O projeto demonstra encapsulamento através de:
 ## Estrutura
 
 ```
+Main.java                       # Main para testar ContaBancaria
 ContaBancaria.java              # Classe principal com a lógica da conta
 SaldoInsuficienteException.java # Exceção lançada em saques com saldo insuficiente
 ```
